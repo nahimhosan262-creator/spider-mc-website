@@ -218,3 +218,36 @@ h1 span,.section-heading h2 span,.community-box h2 span{color:var(--cyan);text-s
   to { background-position: -150% 0; }
 }
 
+
+/* SPIDER MC - YOUTUBE BLACK HOLE BACKGROUND */
+.hero-art .black-hole-video {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 320px;
+  height: 205px;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  overflow: hidden;
+  z-index: 1;
+  pointer-events: none;
+  background: #000;
+  box-shadow: 0 0 30px rgba(0, 140, 255, .45);
+}
+
+.hero-art .black-hole-video iframe {
+  position: absolute;
+  width: 177.78%;
+  height: 177.78%;
+  left: -38.89%;
+  top: -38.89%;
+  border: 0;
+  pointer-events: none;
+}
+
+@media (max-width: 600px) {
+  .hero-art .black-hole-video {
+    width: 280px;
+    height: 180px;
+  }
+}
